@@ -68,8 +68,7 @@ Navigate through the app using the tabs and screens for managing rooms, resident
 
 Enjoy the simplicity and efficiency of managing your hostel with the Hostel Management Applic
 ![Screenshot_1705997705](https://github.com/muhammed-aslam-pm/Hostel-App-Flutter/assets/124497102/dbe80c3f-3ae7-4f3d-a553-beeca915a9fc)
-ation!
-![Screenshot_1705997716](https://github.com/muhammed-aslam-pm/Hostel-App
+ation! ![Screenshot_1705997716](https://github.com/muhammed-aslam-pm/Hostel-App
 ![Screenshot_1705997744](https://github.com/muhammed-aslam-pm/Hostel-App-Flutter/assets/124497102/e5fea321-89b6-4225-9880-98e61e5b7060)
 -Flutter/assets/124497102/beb69744-64f4-422b-a7ae-3e5117bb2786)
 ![Screenshot_1705997737](https://github.com/muhammed-aslam-pm/Hostel-App-Flutter/assets/124497102/d89c3277-9639-4cfd-9607-08da10b80869)
